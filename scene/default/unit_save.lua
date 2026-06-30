@@ -1,0 +1,4 @@
+units_to_create = {
+    {name = '$$default_units_ts.unit.星火战士.root', is_main_hero = 0, use_default_ai = '', team_id = 1, random_model_index = -1, position = {x = 3656.4, y = 3652.0, z = 0.0}, facing = 0, scale = {x = 1.0, y = 1.0, z = 1.0}, scene_path = '', custom_name = '[默认]近战英雄样例', node_mark = '初始地图_1', group = '', rank = '初始地图/4', is_item = false, item_link = '', description = '', invisible = '', unselectable = '', light_baked_enable = false, attribute = {}, },
+    {name = '$$p_wgmc.unit.默认主控.root', is_main_hero = 1, use_default_ai = '', team_id = 1, random_model_index = -1, position = {x = 2168.6, y = 1883.7, z = 0.0}, facing = 0, scale = {x = 1.0, y = 1.0, z = 1.0}, scene_path = '', custom_name = '默认主控', node_mark = '初始地图_2', group = '', rank = '初始地图/5', is_item = false, item_link = '', description = '', invisible = '', unselectable = '', light_baked_enable = false, attribute = {}, },
+}

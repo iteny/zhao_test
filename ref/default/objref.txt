@@ -1,0 +1,2 @@
+UI/font/Regular/RegularBold.otf
+UI/font/SourceHanSerif/SourceHanSerifBold.otf
